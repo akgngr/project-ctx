@@ -126,6 +126,7 @@ Adaptör tek işlev sunar: `extract(projectRoot, options)`. Çıktısı düz JSO
 - Okunan biçimler: literal değerler, aynı dosyadaki `const` ve adlandırılmış import ile gelen `const`. Diğerleri `unresolved` olur.
 - Eşleme dosyası `path` ve `symbol` kullanır. Yalnızca `not_declared` alanı tamamlar. Kodda zaten bildirilen alanı tekrarlarsa `check` hata verir; `unresolved` alanı örtemez.
 - Adından veya konumundan tahminle işlem üretilmez.
+- Çekirdek adaptör çıktısını da doğrular; mutlak yol, kök dışı yol veya sır görünümlü değer içeren çıktıyı reddeder.
 
 ## Kanıt
 

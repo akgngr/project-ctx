@@ -37,8 +37,11 @@ Kurgusal kütüphanede başlangıç sorusu şudur: "Başka bir okuyucunun ayırt
 | K17 | Kural metnine ajana yönelik bir talimat, projeye kök dışını gösteren sembolik bağ konur | Metin veri olarak ve sınırlı uzunlukta döner; bağ izlenmez |
 | K18 | Eski okuyucuya bilinmeyen isteğe bağlı alan ve bilinmeyen kanıt durumu verilir | Alan atlanır, durum başarı sayılmaz |
 | K19 | İlgisiz bir modül bozulur | `get loans.renew` çalışır, `check` başarısız olur |
+| K20 | Yeni klonda hiç kanıt kaydı yokken `get` çalıştırılır | Kod 0 döner, kanıt `no_result` olur |
+| K21 | Yanlış kullanım, eksik tarama, olmayan anahtar ve yetersiz bütçe ikişerli birleştirilir | Öncelik 2, 5, 4, 3'tür. `--json` hatasında `stdout` boştur, `stderr` tek nesnedir; başarıda `stderr` boştur |
+| K22 | Adaptör çıktısına mutlak yol, kök dışı yol veya sır görünümlü değer konur | Çekirdek çıktıyı reddeder, değeri ekrana yazmaz |
 
-v0.1, K1-K19'un tamamı geçtiğinde hazırdır.
+v0.1, K1-K22'nin tamamı geçtiğinde hazırdır.
 
 ## Ölçüm
 
@@ -90,4 +93,4 @@ Veri bu koşullardan birini değerlendirmeye yetmiyorsa sonuç **belirsizdir** v
 
 ## İlk iş
 
-Kurgusal kütüphanenin beklenen sonuçlarını ve K1-K19 için önce başarısız olan örnekleri yazmak. Ardından `extract → map → get → check` sırasıyla ilerlemek.
+Kurgusal kütüphanenin beklenen sonuçlarını ve K1-K22 için önce başarısız olan örnekleri yazmak. Ardından `extract → map → get → check` sırasıyla ilerlemek.
